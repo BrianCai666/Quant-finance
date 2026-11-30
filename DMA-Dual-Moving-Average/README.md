@@ -1,3 +1,10 @@
+Important Announcement (Project Status & Known Issues)
+
+This project is the very first quant-finance project I vibe-coded with AI. I was so confident that I believed every quant-finance project could be created with the assistance of AI.
+
+Yet over the past six months of continuous learning, I’ve realized that my code still has numerous problems, such as incorrect profit/loss calculations. 
+
+I’ve decided to leave this code on GitHub as a powerful reminder that AI can’t be right all the time. Without the relevant knowledge and experience, even with the best AI model, it is impossible to build a proper, flawless quant-finance project.
 # AAPL Dual Moving Average Trading Strategy(2025)
 
 A quantitative trading strategy implementation for Apple Inc. (AAPL) stock using a dual moving average crossover system with comprehensive performance analysis.

@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL / extension files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+
+# Distribution / packaging / test / coverage artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments & Conda
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs, temporary files & secrets
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+!.env.example
+
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+*.xdv
